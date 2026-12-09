@@ -1,0 +1,168 @@
+*{
+    padding: 0;
+    margin: 0;
+    text-decoration: none;
+    box-sizing: border-box;
+    /* color: white; */
+    font-family: sans-serif;
+}
+body{
+    height: 2100px;
+    background-color: #F5F5DC;
+   
+}
+
+.continer_header{
+    background-color:#123 ;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 30px;
+    margin: 10px;
+    flex-wrap: wrap;
+ 
+
+}
+.header_live img{
+   width: 90px;
+   border-radius: 30px;
+}
+.header_live{
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    color: #fff;
+}
+
+.serching{
+    width: 16;
+    background-color: #fff;
+    border-radius: 4px;
+
+}
+
+.serching form input{
+    padding: 10px;
+    width: 250px;
+    cursor: pointer;
+}
+.header_write  {
+ display: flex;
+ align-items: center;
+ gap: 40px;
+}
+.header_write a{
+    margin: 10px;
+    background-color: #fff;
+    padding: 10px;
+    border-radius: 4px;
+    transition: 0.5s;
+}
+.header_write a:hover{
+    background-color:#123;
+}
+.confirtic {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+
+.signup{
+    background-color: #fff;
+    padding: 10px;
+    border-radius: 10px;
+    transition: 0.5s;
+}
+.logout{
+     background-color: #fff;
+    padding: 10px;
+    border-radius: 10px;
+    transition: 0.5s;
+}
+
+.logout:hover,.signup{
+  background-color: red;
+}
+
+.contine{
+    position: relative;
+    background-color: #123;
+    margin: auto;
+    width: 99%;
+}
+/*swiper continer */
+
+.swiper-wrapper{
+    
+    margin-top:50px ;
+    width: 100%;
+    align-items: center;
+    text-align: center;
+   
+    
+}
+
+.continer{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(260px,1fr));
+    gap: 30px;
+    max-width: 1850px;
+    width: 100%;
+    margin: 22px;
+    background-color: bisque;
+    height: 340px;
+    
+   
+
+}
+.card{
+    border-radius: 20px;
+    overflow: hidden;
+    border-radius:20px;
+    border-radius: 30px;
+    
+
+}
+.card img{
+    height: 200px;
+    width: 100%;
+    object-fit: cover;
+}
+.card_content{
+ padding: 22px;
+ align-items: center;
+ text-align: center;
+}
+.card_content h3,p{
+    font-size: large;
+
+}
+.card_content button{
+    border: none;
+    background-color: #F5F5DC;
+    padding: 10px;
+    border-radius:8px ;
+    color: red;
+    transition: 0.5s;
+    width: 90PX;
+}
+.card_content button:hover{
+    background-color: #123;
+}
+
+
+
+
+.list_drink{
+    background-color: red;
+    margin: auto;
+    width: 99%;
+    padding: 20px;    
+}
+.list_drink .dink h2{
+    display: flex;
+    justify-content: center;
+    align-items:center ;
+    color: #fff;
+}
